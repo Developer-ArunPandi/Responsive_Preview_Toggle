@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Preview</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Preview Mode</h1>
+            <div class="status-indicator" id="statusIndicator"></div>
+        </header>
+
+        <div class="device-grid">
+            <button class="device-btn" data-device="mobile" data-width="375">
+                <span class="icon">📱</span>
+                <span class="label">Mobile</span>
+                <span class="size">375px</span>
+            </button>
+            <button class="device-btn" data-device="tablet" data-width="768">
+                <span class="icon">📱</span>
+                <span class="label">Tablet</span>
+                <span class="size">768px</span>
+            </button>
+            <button class="device-btn" data-device="laptop" data-width="1366">
+                <span class="icon">💻</span>
+                <span class="label">Laptop</span>
+                <span class="size">1366px</span>
+            </button>
+            <button class="device-btn" data-device="desktop" data-width="1920">
+                <span class="icon">🖥️</span>
+                <span class="label">Desktop</span>
+                <span class="size">1920px</span>
+            </button>
+        </div>
+
+        <div class="custom-control">
+            <label>Custom Size</label>
+            <div class="input-group">
+                <input type="number" id="customWidth" placeholder="Width" min="320">
+                <span class="separator">×</span>
+                <input type="number" id="customHeight" placeholder="Height" min="480">
+            </div>
+            <button id="applyCustom" class="apply-btn">Apply</button>
+            <div id="errorMsg" class="error-msg"></div>
+        </div>
+
+        <!-- Toggles Removed -->
+        <div class="actions">
+            <button id="resetBtn" class="danger-btn">Reset View</button>
+        </div>
+
+        <footer>
+            <small>Alt + Shift + R to Toggle</small>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
