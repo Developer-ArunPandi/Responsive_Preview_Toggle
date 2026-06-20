@@ -587,8 +587,8 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fi
 ## 👤 Author
 
 **Created by:** [Arun Pandi B]  
-**GitHub:** [@yourprofile](https://github.com/Developer-ArunPandi/Responsive_Preview_Toggle)  
-**Contact:** [your.email@example.com](mailto:developerarun01@gmail.com)
+**GitHub:** [https://github.com/Developer-ArunPandi/Responsive_Preview_Toggl](https://github.com/Developer-ArunPandi/Responsive_Preview_Toggle)  
+**Contact:** [developerarun01@gmail.com](mailto:developerarun01@gmail.com)
 
 ### Acknowledgments
 
