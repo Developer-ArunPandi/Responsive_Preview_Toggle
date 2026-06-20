@@ -535,7 +535,7 @@ We welcome contributions! Here's how to get started:
 1. **Fork the repository**
 2. **Clone your fork**
    ```bash
-   git clone https://github.com/yourusername/responsive-preview-toggle.git
+   git clone https://github.com/Developer-ArunPandi/Responsive_Preview_Toggle.git
    ```
 3. **Load unpacked extension** (see Installation section)
 4. **Make changes** in your code editor
@@ -586,9 +586,9 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fi
 
 ## 👤 Author
 
-**Created by:** [Your Name/Organization]  
-**GitHub:** [@yourprofile](https://github.com/yourprofile)  
-**Contact:** [your.email@example.com](mailto:your.email@example.com)
+**Created by:** [Arun Pandi B]  
+**GitHub:** [@yourprofile](https://github.com/Developer-ArunPandi/Responsive_Preview_Toggle)  
+**Contact:** [your.email@example.com](mailto:developerarun01@gmail.com)
 
 ### Acknowledgments
 
